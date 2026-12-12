@@ -5,7 +5,7 @@ Compresses repetitive application logs and uses Google Gemini (`gemini-3.5-flash
 ## Links
 - **GitHub Repository:** https://github.com/YuvrajSaxena/incident-log-analyzer
 - **Live Web App (Render):** https://incident-log-analyzer-vtkh.onrender.com
-- **Notebook:** `Untitled0.ipynb` (developed and tested in Google Colab)
+- **Notebook:** `incident-log-analyzer.ipynb` (developed and tested in Google Colab)
 
 ## Engineering Decisions
 - **Stack (`Python`, `Flask`, `Gunicorn`, `google-genai`):** Built a lightweight Flask web app served with Gunicorn on Render for quick browser testing, alongside a Google Colab notebook (`Untitled0.ipynb`) for interactive experimentation.
